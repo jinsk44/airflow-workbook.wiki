@@ -1,0 +1,15 @@
+
+
+## MAC 환경변수
+* 기본적으로 ``` $ env ``` 를 입력하면 현재 세션에 정의된 환경 변수들을 화면에 출력함
+* $AIRFLOW_HOME는 기본적으로 '~/airflow' 로 셋팅됨
+* 연습용으로 Home을 다른 곳에 셋팅하고 싶다면, pip install airflow 하기 전에 ``` export AIRFLOW_HOME=~/Development/airflow-workbook ``` 을 실행할 것
+* ``` echo $AIRFLOW_HOME ```로 잘 셋팅되었는 지 확인하자.
+
+## airflow 셋팅
+ ``` pip install airflow  ```
+
+
+## Autoenv 셋팅
+* .env 파일 생성 후 ``` source ~/.venv/airflow-workbook/bin/activate ``` 입력
+* 지금 repository를 테스트용으로만 사용하려면 ``` export AIRFLOW_HOME=/Users/skjin/Development/airflow-workbook/ ```도 추가
