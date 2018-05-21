@@ -6,7 +6,7 @@
 * 연습용으로 Home을 다른 곳에 셋팅하고 싶다면, pip install airflow 하기 전에 ``` export AIRFLOW_HOME=~/Development/airflow-workbook ``` 을 실행할 것
 * ``` echo $AIRFLOW_HOME ```로 잘 셋팅되었는 지 확인하자.
 
-## airflow 셋팅
+## Airflow 셋팅
 * ``` pip install airflow  ```
 * ``` airflow  initdb ```를 하면 airflow.cfg, airflow.db, unittests.cfg 파일이 생성된다.
 
@@ -14,4 +14,14 @@
 * .env 파일 생성 후 ``` source ~/.venv/airflow-workbook/bin/activate ``` 입력
 * 지금 repository를 테스트용으로만 사용하려면 .env에 ``` export AIRFLOW_HOME=~/Development/airflow-workbook/ ```도 추가
 * 테스트가 아닌 airflow를 사용하려면 AIRFLOW_HOME을 다시 셋팅해주어야 한다. ex) ``` export AIRFLOW_HOME=~/airflow ```
+
+## Airflow 실행
+<pre><code>
+# 8080 기본 포트로 airflow 실행
+airflow webserver -p 8080
+airflow scheduler -p 8080
+
+# daemon으로 실행
+airflow webserver -D
+airflow scheduler -D</code></pre>
 
