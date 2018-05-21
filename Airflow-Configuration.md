@@ -11,8 +11,8 @@
 * ``` airflow  initdb ```를 하면 airflow.cfg, airflow.db, unittests.cfg 파일이 생성된다.
 
 ## Autoenv 셋팅
-* .env 파일 생성 후 ``` source ~/.venv/airflow-workbook/bin/activate ``` 입력
-* 지금 repository를 테스트용으로만 사용하려면 .env에 ``` export AIRFLOW_HOME=~/Development/airflow-workbook/ ```도 추가
+* .env 파일 생성 후 ``` source ~/.venv/airflow-workbook/bin/activate ``` 입력 (virtualenv 있는 디렉토리 입력)
+* 지금 repository를 테스트용으로만 사용하려면 .env에 ``` export AIRFLOW_HOME=~/Development/airflow-workbook/ ```도 추가 (airflow test 디렉토리 입력)
 * 테스트가 아닌 airflow를 사용하려면 AIRFLOW_HOME을 다시 셋팅해주어야 한다. ex) ``` export AIRFLOW_HOME=~/airflow ```
 
 ## Airflow 실행
