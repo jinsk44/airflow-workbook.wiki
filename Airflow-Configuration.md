@@ -16,12 +16,18 @@
 * 테스트가 아닌 airflow를 사용하려면 AIRFLOW_HOME을 다시 셋팅해주어야 한다. ex) ``` export AIRFLOW_HOME=~/airflow ```
 
 ## Airflow 실행
-<pre><code>
-# 8080 기본 포트로 airflow 실행
+<pre><code># 8080 기본 포트로 airflow 실행
 airflow webserver -p 8080
 airflow scheduler -p 8080
 
 # daemon으로 실행
 airflow webserver -D
-airflow scheduler -D</code></pre>
+airflow scheduler -D
+
+# process 확인
+ps -ef | grep airflow
+
+# process 죽이기
+* cat $AIRFLOW_HOME/airflow-webserver.pid | xargs kill
+* cat $AIRFLOW_HOME/airflow-scheduler.pid | xargs kill</code></pre>
 
