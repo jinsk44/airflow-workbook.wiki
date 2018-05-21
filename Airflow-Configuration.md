@@ -12,4 +12,6 @@
 
 ## Autoenv 셋팅
 * .env 파일 생성 후 ``` source ~/.venv/airflow-workbook/bin/activate ``` 입력
-* 지금 repository를 테스트용으로만 사용하려면 .env에 ``` export AIRFLOW_HOME=/Users/skjin/Development/airflow-workbook/ ```도 추가
+* 지금 repository를 테스트용으로만 사용하려면 .env에 ``` export AIRFLOW_HOME=~/Development/airflow-workbook/ ```도 추가
+* 테스트가 아닌 airflow를 사용하려면 AIRFLOW_HOME을 다시 셋팅해주어야 한다. ex) ``` export AIRFLOW_HOME=~/airflow ```
+
