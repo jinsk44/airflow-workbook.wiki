@@ -31,3 +31,6 @@ ps -ef | grep airflow
 * cat $AIRFLOW_HOME/airflow-webserver.pid | xargs kill
 * cat $AIRFLOW_HOME/airflow-scheduler.pid | xargs kill</code></pre>
 
+airflow 웹서버와 스케줄러를 실행시키면
+airflow-webserver.pid와 airflow-scheduler.pid 가 생성된다.
+
