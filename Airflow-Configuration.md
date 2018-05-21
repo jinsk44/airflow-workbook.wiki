@@ -7,9 +7,9 @@
 * ``` echo $AIRFLOW_HOME ```로 잘 셋팅되었는 지 확인하자.
 
 ## airflow 셋팅
- ``` pip install airflow  ```
-
+* ``` pip install airflow  ```
+* ``` airflow  initdb ```를 하면 airflow.cfg, airflow.db, unittests.cfg 파일이 생성된다.
 
 ## Autoenv 셋팅
 * .env 파일 생성 후 ``` source ~/.venv/airflow-workbook/bin/activate ``` 입력
-* 지금 repository를 테스트용으로만 사용하려면 ``` export AIRFLOW_HOME=/Users/skjin/Development/airflow-workbook/ ```도 추가
+* 지금 repository를 테스트용으로만 사용하려면 .env에 ``` export AIRFLOW_HOME=/Users/skjin/Development/airflow-workbook/ ```도 추가
